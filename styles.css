@@ -1,0 +1,150 @@
+/* General Body */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+/* Wrapper for image + container */
+.wrapper {
+  display: flex;
+  min-height: 100vh; /* full viewport height */
+  align-items: stretch; /* both children stretch equally */
+}
+
+/* Image Section */
+#img {
+  flex: 1; /* takes left side */
+  position: relative;
+  min-height: 100vh; /* at least full screen */
+}
+
+/* Main background image fills container height */
+.bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay + text container */
+.overlay-container {
+  position: absolute;
+  top: 20%;
+  left: 20%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.overlay-img {
+  width: 150px;
+  height: auto;
+}
+
+.odin-text {
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  margin: 0;
+}
+
+/* Main container */
+.container {
+  flex: 1; /* take equal width as image */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* center vertically */
+  padding: 40px;
+  background-color: #f4f4f4; /* optional: same as body */
+}
+
+/* Content Text */
+.container .content {
+  margin-bottom: 30px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.container .content p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Form Box */
+.container .form {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Rows of 2 inputs */
+.row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 12px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  border: 2px solid #596d48;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#password,
+#cpassword {
+  border: 1px solid red;
+}
+
+/* Submit Button */
+button {
+  margin-top: 20px;
+  padding: 12px 28px;
+  background-color: #596d48;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #4a5836;
+}
+
+/* Login Link */
+#link {
+  margin-top: 15px;
+}
+
+#link a {
+  text-decoration: none;
+  color: #596d48;
+  font-weight: bold;
+}
+
+#link a:hover {
+  text-decoration: underline;
+}
